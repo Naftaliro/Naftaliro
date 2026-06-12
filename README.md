@@ -2,6 +2,17 @@
 
 I build open-source tools for Linux users — the kind of things that should exist but don't. My focus is on making system configuration accessible to people who shouldn't need a terminal to get their computer working the way they want.
 
+## 📊 My GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Naftaliro&show_icons=true&theme=radical&hide_border=true&count_private=true" alt="Naftali's GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Naftaliro&layout=compact&theme=radical&hide_border=true" alt="Top Languages" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Naftaliro&theme=radical&hide_border=true" alt="GitHub Streak" />
+</p>
+
 ## What I'm Working On
 
 | Project | Description |
