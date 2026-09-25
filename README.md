@@ -1,37 +1,19 @@
-# Hey, I'm Naftali
+### hey, i'm naftali
 
-I build open-source tools for Linux users and sysadmins — the kind of things that should exist but don't. My focus is on making system configuration and server management accessible to everyone.
+i go by kestrel / 3hz online. linux, security, and building little tools i wish already existed. level II support at ace computers.
 
-## 🚀 Featured Project: PZ Server Manager
+[3hz.dev](https://3hz.dev) · [naftaliro.dev](https://naftaliro.dev) · [mitchellberg.org](https://mitchellberg.org)
 
-[**PZ Server Manager**](https://github.com/Naftaliro/pz-server-manager) is a full-featured Windows 11 desktop application for managing multiple Project Zomboid dedicated servers. 
+#### stuff i've made
 
-- **Tech Stack**: Electron, React, TypeScript, Tailwind CSS, Zustand.
-- **Complexity**: Features SteamCMD integration, multi-server profile management, live console output, and an automated update system.
-- **Status**: 13 releases, active development.
+- **[pz-server-manager](https://github.com/Naftaliro/pz-server-manager)** - windows app for running project zomboid dedicated servers. steamcmd, console, mod manager, auto updates. electron + react + typescript
+- **[first-steps](https://github.com/Naftaliro/first-steps)** - setup wizard for zorin os / ubuntu so new linux people never have to open a terminal. python + gtk4
+- **[gnome-theme-switcher](https://github.com/Naftaliro/gnome-theme-switcher)** - switch gnome themes from the terminal. one python file, no dependencies
+- **[zorinos-gnome-themes](https://github.com/Naftaliro/zorinos-gnome-themes)** - install scripts for macos, windows and linux style themes on zorin os 18
 
----
+most of it is unfinished and i'm okay with that.
 
-## 🛠️ What I'm Working On
-
-| Project | Description | Tech |
-|---------|-------------|------|
-| [**First Steps**](https://github.com/Naftaliro/first-steps) | A GTK4 + LibAdwaita onboarding wizard for Zorin OS and Ubuntu. Handles codecs, drivers, and system hardening through a clean UI. | Python, GTK4 |
-| [**GNOME Theme Switcher**](https://github.com/Naftaliro/gnome-theme-switcher) | A TUI for switching system-wide GNOME themes with zero dependencies. | Python, Bash |
-| [**Zorin OS Themes**](https://github.com/Naftaliro/zorinos-gnome-themes) | macOS and Windows-inspired theme installers for Zorin OS 18. | Shell |
-
-## 🛡️ Systems & Security
-
-Beyond desktop tools, I care deeply about **system administration** and **cybersecurity**. I focus on:
-- **Automation**: Bridging the gap between manual terminal work and streamlined workflows.
-- **Hardening**: Building tools that make security best practices (firewalls, drivers, updates) the default path for users.
-- **Management**: Designing interfaces for complex backend processes like SteamCMD and server orchestration.
-
-Everything I ship is open-source, properly audited, and designed to be installed and removed cleanly.
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Naftaliro&show_icons=true&theme=radical&hide_border=true&count_private=true" alt="Naftali's GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Naftaliro&layout=compact&theme=radical&hide_border=true" alt="Top Languages" />
+<p>
+  <img src="https://github-readme-stats.vercel.app/api?username=Naftaliro&show_icons=true&theme=catppuccin_mocha&hide_border=true&count_private=true" alt="github stats" height="165">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Naftaliro&layout=compact&theme=catppuccin_mocha&hide_border=true" alt="top languages" height="165">
 </p>
