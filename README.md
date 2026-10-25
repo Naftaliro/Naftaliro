@@ -1,6 +1,6 @@
 ### hey, i'm naftali
 
-i go by kestrel / 3hz online. linux, security, and building little tools i wish already existed. level II support at ace computers.
+i go by kestrel / 3hz / localhost online. linux, security, and building little tools i wish already existed. level II support.
 
 [3hz.dev](https://3hz.dev) · [naftaliro.dev](https://naftaliro.dev) · [mitchellberg.org](https://mitchellberg.org)
 
